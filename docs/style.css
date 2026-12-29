@@ -38,8 +38,10 @@ dd { margin: 0; color: var(--soft); }
 .pair { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px 64px; padding: clamp(56px, 8vw, 96px) 0; }
 .pair p { margin: 0 0 16px; max-width: 34em; }
 address { font-style: normal; }
-.pair .legal { margin-top: 16px; font-size: 16px; color: var(--soft); }
-footer { padding: 24px 0 40px; border-top: 1px solid var(--line); font-size: 15px; color: var(--soft); }
+.imprint { padding: clamp(40px, 7vw, 80px) 0 clamp(64px, 11vw, 136px); }
+.imprint h1 { margin-bottom: clamp(32px, 5vw, 56px); }
+.imprint dd { color: var(--text); }
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding: 24px 0 40px; border-top: 1px solid var(--line); font-size: 15px; color: var(--soft); }
 
 @media (max-width: 700px) {
   dl div, .pair { grid-template-columns: minmax(0, 1fr); }

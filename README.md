@@ -1,8 +1,9 @@
 # kestico.com
 
-The website of Kestico BV: one page, no cookies, no trackers, nothing loaded from other companies.
+The website of Kestico BV: two pages, no cookies, no trackers, nothing loaded from other companies.
 
-- `docs/index.html`: the text
+- `docs/index.html`: the home page
+- `docs/imprint/index.html`: the company details
 - `docs/style.css`: the looks, light and dark
 - `docs/icon.svg`: the logo in the browser tab and at the top
 - `docs/404.html`: shown for links that don't exist
