@@ -1,10 +1,11 @@
 # kestico.com
 
-The website of Kestico BV: two pages, no cookies, no trackers, nothing loaded from other companies.
+The website of Kestico BV: three pages, no cookies, no trackers, nothing loaded from other companies.
 
 - `docs/index.html`: the home page
 - `docs/imprint/index.html`: the company details
 - `docs/imprint/email.js`: shows the email address after a click, so spam robots don't find it. Don't write the address in full anywhere in this folder
+- `docs/privacy/index.html`: the privacy policy for this website and its email. Change it, and its date, when the hosting, the email service or anything else it describes changes
 - `docs/style.css`: the looks, light and dark
 - `docs/icon.svg`: the logo in the browser tab and at the top
 - `docs/404.html`: shown for links that don't exist
