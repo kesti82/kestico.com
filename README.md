@@ -13,4 +13,18 @@ To look at it on your own computer, run this in this folder and open http://loca
 python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 ```
 
-Not online yet. The site can be put on any host for static files; the folder to publish is `docs/`. When the domain is pointed at it, change only the website records (A, AAAA, HTTPS and `www`) at Squarespace. Leave the MX and TXT records alone: they are for email.
+## Online
+
+GitHub Pages publishes the `docs/` folder of the `main` branch; a change is online a few minutes after it's pushed. `docs/CNAME` holds the domain name. This repository is public, so put nothing private in it.
+
+At Squarespace (kestico.com > DNS), these records belong to the website:
+
+| Type | Name | Data |
+| --- | --- | --- |
+| A | `@` | `185.199.108.153` |
+| A | `@` | `185.199.109.153` |
+| A | `@` | `185.199.110.153` |
+| A | `@` | `185.199.111.153` |
+| CNAME | `www` | `kesti82.github.io` |
+
+Leave the MX and TXT records alone: they are for email.
