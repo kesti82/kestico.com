@@ -4,6 +4,7 @@ The website of Kestico BV: two pages, no cookies, no trackers, nothing loaded fr
 
 - `docs/index.html`: the home page
 - `docs/imprint/index.html`: the company details
+- `docs/imprint/email.js`: shows the email address after a click, so spam robots don't find it. Don't write the address in full anywhere in this folder
 - `docs/style.css`: the looks, light and dark
 - `docs/icon.svg`: the logo in the browser tab and at the top
 - `docs/404.html`: shown for links that don't exist
